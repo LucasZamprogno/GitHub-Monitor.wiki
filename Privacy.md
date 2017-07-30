@@ -1,0 +1,1 @@
+This extension will monitor development related activity on GitHub via gaze data and DOM events, and basic gaze duration and location data on other pages. All potentially sensitive data (code text, filenames, etc.) is obfuscated by default.
