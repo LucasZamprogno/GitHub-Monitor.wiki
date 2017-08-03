@@ -20,9 +20,11 @@ General:
 - What are the main things you were looking for when doing a review?
 - Were any of these reviews different from a typical review for you? If so, how?
 - (If not obvious) Is there a standard approach you take to reviews? How closely did you follow it?
+
 Code focus:
 - When looking at code that changed, are there certain changes that (catch your attention/you look for/you feel comfortable skipping)?
 - What leads you to look at code that didn't change?
+
 Information:
 - (If they read comments) What kind of information do you hope to get from reading comments?
 - How often do you use resources outside of GitHub, what typically causes you to seek out those resources?
