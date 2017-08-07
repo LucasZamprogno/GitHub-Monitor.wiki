@@ -8,6 +8,7 @@
 - If/when reviewers _do_ leave the diff, what is it for?
 
 ## Procedure
+- At the start of the session, reiterate that they don't need to go faster or slower or anything, just be honest
 - During pilot study, we will observe what reviewers look at:
     - Parts of the file unaffected by structural changes?
     - Other files that are unaffected by structural changes?
@@ -32,3 +33,27 @@ Information:
 - How often do you use resources outside of GitHub, what typically causes you to seek out those resources?
 - What (type of) information do you feel is missing, hard to find, or hard to understand?
 - Is there anything that stood out to you during a review that you decided not to document? If so, what was it and why did you choose not to mention it?
+
+## Analysis
+Observations from in person (hard to get from data):
+- Are they following variables/methods? e.g. copying variable name and searching?
+- Is the content of any comments influencing their browsing habits?
+- Directly notice if/when reviewers do leave the diff, what was it for?
+- Were any non-chrome programs used?
+
+Diff scale:
+- More/less on additions/deletions/unchanged?
+- Longer lines or shorter lines?
+- Do the expandable sections get expanded?
+- More or less indented?
+- Earlier or later in the diff?
+- Is time spent on a block proportional to the lines changed, equal time per block, etc?
+
+Commit/all file changed scale:
+- Are all the diffs looked at?
+- Is time spent proportional to diff/change size? Does it go down as you get lower down the page?
+- Do reviewers revisit diffs they previously looked at?
+
+Full scale: 
+- Did the reviewer go to the full files of any of the diffs? Any other full files?
+- If any external websites were visited, which ones?
