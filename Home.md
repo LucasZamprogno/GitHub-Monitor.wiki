@@ -22,7 +22,7 @@ General:
 - Were any of these reviews different from a typical review for you? If so, how?
 - (If not obvious) Is there a standard approach you take to reviews? How closely did you follow it?
 - Do you feel like you have/had (generally vs during this session) enough time to do a review?
-- How familiar where you with the code you were reviewing?
+- How familiar were you with the code you were reviewing?
 
 Code focus:
 - When looking at code that changed, are there certain changes that (catch your attention/you look for/you feel comfortable skipping)?
