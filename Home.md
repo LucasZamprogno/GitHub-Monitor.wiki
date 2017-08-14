@@ -1,6 +1,13 @@
 ## Research Questions
-- Our hypothesis is that reviewers skim structural (line) changes, and fail to develop a deeper understanding of impact (e.g., on control/data flow)
-- We want to determine if this affects code review outcomes
+1. To what extent do developers understand the impact of the commits they review?
+  a) What code and resources do reviewers look at? 
+  b) How do developers navigate during review?
+2. What assumptions do developers make about the code they are reviewing?
+3. To what extent does a lack of understanding impact code review outcomes?
+4. What features can help developers better understand code changes during review?
+
+- ~~Our hypothesis is that reviewers skim structural (line) changes, and fail to develop a deeper understanding of impact (e.g., on control/data flow)~~
+- ~~We want to determine if this affects code review outcomes~~
 #### Other thoughts from brainstorm
 - Reviews don't look at: Expandable code sections (same file), other files, API docs etc.
 - Reviewers skim over small lines, get hung up on long/complex lines (boolean logic, chained method calls, etc.)
