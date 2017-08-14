@@ -20,9 +20,13 @@
 ## Interview Question Ideas
 General:
 - Does your company have a procedure or checklist for code review? Did you follow it?
+  - Alternatively, ask if they have a personal policy
 - Did you perform any of these reviews differently from a typical review? If so, how?
+  - I like having this here as a catch for outliers given the (probably) small sample size. If the subject says “I rarely have to spend so much time doing X” that is useful to know.
 - What did you look for during the reviews? *Might need to be more specific.*
+  - This would see if our subject line up with the Bird and Bachelli paper, also different intents could change focus (style consistency wouldn’t look at unchanged code, defect finding might)
 - How familiar were you with the code you reviewed?
+  - This question would mainly be to offer possible explanations of why some people may or may not be looking at certain things, in particular unchanged code. If the subject is very familiar with the file under review, they would likely need less time spent on 
 - ~~Do you feel like you have/had (generally vs during this session) enough time to do a review?~~
 
 Code focus:
@@ -36,14 +40,22 @@ Code focus:
     - Large change
     - Unimportant code
 - What aspects of the code changes did you examine more closely? Why?
+  - This would help with explaining code viewing behaviours. If they are mainly looking for style consistency, you might expect more linear scanning. If they say they are looking for control flow changes, there might be more jumps
 - Why did you seek information outside the unix diff?
+  - Lucas prefers phrasing "What leads you to seek information outside of the diff?"
+  - Pretty straight forward, for this study we may not capture enough data to make any claims on external resource use, but developers should be aware, at least roughly, of what their habits around this are. I expect the majority will just be API/other documentation.
 - Did you consider change impact outside of the unix diff? Why not?
+  - Lucas comment: This could seem somewhat condescending, also a bit similar to info outside of github below
 
 Collaboration focus:
 - (If they read comments) What type of information do you hope to get from reading discussion comments?
+  - This one could go a lot of different ways, but it’s something we definitely can’t pull out of the data (at the moment)
 - Why did you seek information outside GitHub?
+  - For this study we may not capture enough data to make any claims on external resource use, but developers should be aware, at least roughly, of what their habits around this are. I expect the majority will just be API/other documentation.
 - Was there information that you felt was missing or hard to find?
+  - This question would be particularly helpful for Quinn's tool development (could go under Impovements?)
 - Is there anything that stood out to you during a review that you decided not to document? Why?
+  - This one may not be too important, but it is part of a single developers review process, and this information is entirely in their head.
 
 Improvements:
 - Are there any non-collaborative features that could help you better review the code?
