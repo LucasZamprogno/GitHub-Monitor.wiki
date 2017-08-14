@@ -9,11 +9,29 @@
 - Reviewers make assumptions about correctness (i.e., they trust certain aspects of the change)
 
 ## Procedure
-- At the start of the session, reiterate that they don't need to go faster or slower or anything, just be honest
-- During pilot study, we will observe what reviewers look at:
+- Greeting/Introduction
+  - Introduce ourselves
+  - We’re investigating how developers do code reviews
+  - Thanks for taking the time to help us
+  - (Very quickly) To set up we will will need to plug in the eye tracker, run its setup software and do the calibration, then install a chrome extension
+- Setup steps
+  - Tobii software (Hopefully off of flash drive)
+  - Calibration
+  - Check C++ extension
+  - Download chrome extension
+  - Double check settings are okay
+  - Test output
+- Instruction
+  - Ask participant to think out loud about what they’re doing when possible
+  - Reiterate that they should do whatever they normally would, don’t have to speed up or slow down for us or anything, be honest when narrating
+  - Mention mouse cursor for calibration??
+  - Mention sitting position?
+
+- During the study, we will observe what reviewers look at:
     - Parts of the file unaffected by structural changes?
     - Other files that are unaffected by structural changes?
     - External sources of info (e.g., API docs, stack overflow)?
+- Also noting what they mention when thinking aloud
 - Followup interview to ask reviewers about what what implicit assumptions they made during review, and what context + change impact info they want in code review.
 - Ideally also ask higher up management about what they would expect/hope reviewers are doing during a review.
 
