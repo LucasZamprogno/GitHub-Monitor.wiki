@@ -28,17 +28,18 @@
   - Mention sitting position?
 
 - During the study, we will observe what reviewers look at:
-    - Parts of the file unaffected by structural changes?
-    - Other files that are unaffected by structural changes?
-    - External sources of info (e.g., API docs, stack overflow)?
-- Also noting what they mention when thinking aloud
-- Followup interview to ask reviewers about what what implicit assumptions they made during review, and what context + change impact info they want in code review.
+  - Parts of the file unaffected by structural changes?
+  - Other files that are unaffected by structural changes?
+  - External sources of info (e.g. API docs, stack overflow)?
+  - Also noting what they mention when thinking aloud
+- Followup interview to ask reviewers about what what implicit assumptions they made during review, and what context + change impact info they want in code review (see questions below).
 - Ideally also ask higher up management about what they would expect/hope reviewers are doing during a review.
 
 ## Interview Question Ideas
 General:
 - Does your company have a procedure or checklist for code review? Did you follow it?
   - Alternatively, ask if they have a personal policy
+  - This would be an important part of how people do code review that we can't get from gaze data. How to improve code review changes a lot depending on if there are no procedures, procedures that are not followed, or procedures being followed.
 - Did you perform any of these reviews differently from a typical review? If so, how?
   - I like having this here as a catch for outliers given the (probably) small sample size. If the subject says “I rarely have to spend so much time doing X” that is useful to know.
 - What did you look for during the reviews? *Might need to be more specific.*
