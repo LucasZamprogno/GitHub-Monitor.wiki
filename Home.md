@@ -37,9 +37,11 @@
 
 ## Interview Question Ideas
 General:
-- Does your company have a procedure or checklist for code review? Did you follow it?
-  - Alternatively, ask if they have a personal policy
-  - This would be an important part of how people do code review that we can't get from gaze data. How to improve code review changes a lot depending on if there are no procedures, procedures that are not followed, or procedures being followed.
+- Does your company or you have a checklist or procedure/structure for code reviews? 
+- What are the items on the checklists? 
+- Did you follow them and if so, which ones did you follow?
+ ( - Alternatively, ask if they have a personal policy
+  - This would be an important part of how people do code review that we can't get from gaze data. How to improve code review changes a lot depending on if there are no procedures, procedures that are not followed, or procedures being followed.)
 - Did you perform any of these reviews differently from a typical review? If so, how?
   - I like having this here as a catch for outliers given the (probably) small sample size. If the subject says “I rarely have to spend so much time doing X” that is useful to know.
 - What did you look for during the reviews? *Might need to be more specific.*
