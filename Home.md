@@ -6,6 +6,7 @@
 - Reviewers skim over small lines, get hung up on long/complex lines (boolean logic, chained method calls, etc.)
 - Reviewers will look more at the larger blocks, control/information flow
 - If/when reviewers _do_ leave the diff, what is it for?
+- Reviewers make assumptions about correctness (i.e., they trust certain aspects of the change)
 
 ## Procedure
 - At the start of the session, reiterate that they don't need to go faster or slower or anything, just be honest
@@ -18,21 +19,40 @@
 
 ## Interview Question Ideas
 General:
-- What are the main things you were looking for when doing a review?
-- Were any of these reviews different from a typical review for you? If so, how?
-- (If not obvious) Is there a standard approach you take to reviews? How closely did you follow it?
-- Do you feel like you have/had (generally vs during this session) enough time to do a review?
-- How familiar were you with the code you were reviewing?
+- Does your company have a procedure or checklist for code review? Did you follow it?
+- Did you perform any of these reviews differently from a typical review? If so, how?
+- What did you look for during the reviews? *Might need to be more specific.*
+- How familiar were you with the code you reviewed?
+- ~~Do you feel like you have/had (generally vs during this session) enough time to do a review?~~
 
 Code focus:
-- When looking at code that changed, are there certain changes that (catch your attention/you look for/you feel comfortable skipping)?
-- What leads you to look at code that didn't change?
+- What aspects of the code changes did you feel comfortable skipping? Why?
+  - Sample aspects:
+    - Functional (e.g., bugs introduced to the file, module or system).
+    - Non-functional (e.g., understandability, maintainability, security, etc).
+  - Potential reasons:
+    - Trusted developer
+    - Small change
+    - Large change
+    - Unimportant code
+- What aspects of the code changes did you examine more closely? Why?
+- Why did you seek information outside the unix diff?
+- Did you consider change impact outside of the unix diff? Why not?
 
-Information:
-- (If they read comments) What type of information do you hope to get from reading comments?
-- How often do you use resources outside of GitHub, what typically causes you to seek out those resources?
-- What (type of) information do you feel is missing, hard to find, or hard to understand?
-- Is there anything that stood out to you during a review that you decided not to document? If so, what was it and why did you choose not to mention it?
+Collaboration focus:
+- (If they read comments) What type of information do you hope to get from reading discussion comments?
+- Why did you seek information outside GitHub?
+- Was there information that you felt was missing or hard to find?
+- Is there anything that stood out to you during a review that you decided not to document? Why?
+
+Improvements:
+- Are there any non-collaborative features that could help you better review the code?
+  - Code navigation?
+- Are there any collaborative features that could help you better review the code?
+- Is there any additional information that could help you better review the code?
+  - Change impact analysis?
+  - Static analysis results?
+  - Test results?
 
 ## Analysis
 Observations from in person (hard to get from data):
