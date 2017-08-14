@@ -36,7 +36,8 @@
 - Ideally also ask higher up management about what they would expect/hope reviewers are doing during a review.
 
 ## Interview Question Ideas
-General:
+General Code Review Styles/Patterns:
+- What do you do for a code review / how do you perform a code review?
 - Does your company or you have a checklist or procedure/structure for code reviews? 
 - What are the items on the checklists? 
 - Did you follow them and if so, which ones did you follow?
