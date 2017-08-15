@@ -1,7 +1,7 @@
 ## Research Questions
 1. To what extent do developers understand the impact of the commits they review?
-  1. What code and resources do reviewers look at? 
-  2. How do developers navigate during review?
+  - What code and resources do reviewers look at? 
+  - How do developers navigate during review?
 2. What assumptions do developers make about the code they are reviewing?
 3. To what extent does a lack of understanding impact code review outcomes?
 4. What features can help developers better understand code changes during review?
