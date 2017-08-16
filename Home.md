@@ -9,9 +9,10 @@
 Lucas Version
 
 1. What code and resources do reviewers look at? (What do they look at)
-2. How do developers navigate during review? (When do they look at it)
-3. How thorough are developers when doing a review/what information may be missed? (What don't they look at)
-4. What features can help developers better understand code changes during review? (What do they want to look at)
+  i. How do developers navigate during review? (When do they look at it)
+  ii. What information are developers getting? (Why do they look at it)
+2. How thorough are developers when doing a review/what information may be missed? (What don't they look at)
+3. What features can help developers better understand code changes during review? (What do they want to look at)
 
 - ~~Our hypothesis is that reviewers skim structural (line) changes, and fail to develop a deeper understanding of impact (e.g., on control/data flow)~~
 - ~~We want to determine if this affects code review outcomes~~
