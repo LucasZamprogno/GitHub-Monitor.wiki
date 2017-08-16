@@ -6,6 +6,13 @@
 3. To what extent does a lack of understanding impact code review outcomes?
 4. What features can help developers better understand code changes during review?
 
+Lucas Version
+
+- What code and resources do reviewers look at? (What do they look at)
+- How do developers navigate during review? (When do they look at it)
+- How thorough are developers when doing a review/what information may be missed? (What don't they look at)
+- What features can help developers better understand code changes during review? (What do they want to look at)
+
 - ~~Our hypothesis is that reviewers skim structural (line) changes, and fail to develop a deeper understanding of impact (e.g., on control/data flow)~~
 - ~~We want to determine if this affects code review outcomes~~
 #### Other thoughts from brainstorm
@@ -46,10 +53,10 @@
 General Code Review Styles/Patterns:
 - What do you do for a code review / how do you perform a code review?
 - Does your company or you have a checklist or procedure/structure for code reviews? 
-- What are the items on the checklists? 
-- Did you follow them and if so, which ones did you follow?
- ( - Alternatively, ask if they have a personal policy
-  - This would be an important part of how people do code review that we can't get from gaze data. How to improve code review changes a lot depending on if there are no procedures, procedures that are not followed, or procedures being followed.)
+  - What are the items on the checklists? 
+  - Did you follow them and if so, which ones did you follow?
+  - Alternatively, ask if they have a personal policy
+  - This would be an important part of how people do code review that we can't get from gaze data. How to improve code review changes a lot depending on if there are no procedures, procedures that are not followed, or procedures being followed.
 - Did you perform any of these reviews differently from a typical review? If so, how?
   - I like having this here as a catch for outliers given the (probably) small sample size. If the subject says “I rarely have to spend so much time doing X” that is useful to know.
 - What did you look for during the reviews? *Might need to be more specific.*
