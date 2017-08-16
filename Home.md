@@ -9,8 +9,8 @@
 Lucas Version
 
 1. What code and resources do reviewers look at? (What do they look at)
-  * How do developers navigate during review? (When do they look at it)
-  * What information are developers getting? (Why do they look at it)
+   1. How do developers navigate during review? (When do they look at it)
+   2. What information are developers getting? (Why do they look at it)
 
 2. How thorough are developers when doing a review/what information may be missed? (What don't they look at)
 
