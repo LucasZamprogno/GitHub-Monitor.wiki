@@ -92,7 +92,7 @@ Collaboration focus:
 - Why did you seek information outside GitHub?
   - For this study we may not capture enough data to make any claims on external resource use, but developers should be aware, at least roughly, of what their habits around this are. I expect the majority will just be API/other documentation.
 - Was there information that you felt was missing or hard to find?
-  - This question would be particularly helpful for Quinn's tool development (could go under Impovements?)
+  - This question would be particularly helpful for Quinn's tool development (could go under Improvements?)
 - Is there anything that stood out to you during a review that you decided not to document? Why?
   - This one may not be too important, but it is part of a single developers review process, and this information is entirely in their head.
 
