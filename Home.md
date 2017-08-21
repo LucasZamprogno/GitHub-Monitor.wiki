@@ -129,3 +129,4 @@ Commit/all file changed scale:
 Full scale: 
 - Did the reviewer go to the full files of any of the diffs? Any other full files?
 - If any external websites were visited, which ones?
+- Most frequent page changes (should spot any back and forth activity)/pages involved in changes
