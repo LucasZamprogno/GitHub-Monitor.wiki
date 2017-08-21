@@ -40,6 +40,7 @@ Lucas Version
   - Test output
 - Instruction
   - Ask participant to think out loud about what they’re doing when possible
+  - Please commit to split or unified diffs, don't switch between
   - Reiterate that they should do whatever they normally would, don’t have to speed up or slow down for us or anything, be honest when narrating
   - Mention mouse cursor for calibration??
   - Mention sitting position?
