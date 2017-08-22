@@ -1,5 +1,5 @@
 From diff:  
-Number of changes per type/amount of change text 
+Number of changes per type/amount of change text  
 Total lines/changes/text  
 Median line length  
 Median/avg indentation  
