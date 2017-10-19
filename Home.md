@@ -84,8 +84,9 @@ Code focus:
 - Why did you seek information outside the unix diff?
   - Lucas prefers phrasing "What leads you to seek information outside of the diff?"
   - Pretty straight forward, for this study we may not capture enough data to make any claims on external resource use, but developers should be aware, at least roughly, of what their habits around this are. I expect the majority will just be API/other documentation.
-- Did you consider change impact outside of the unix diff? Why/why not?
-  - Lucas comment: This could seem somewhat condescending, also a bit similar to info outside of github below
+- Did you think about how the change would impact code outside of the changed lines?
+  - What were you looking for when you went outside of the unix diff?
+
 
 Collaboration focus:
 - (If they read comments) What type of information do you hope to get from reading discussion comments?
