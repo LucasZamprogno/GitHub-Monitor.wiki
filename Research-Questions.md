@@ -1,3 +1,5 @@
+At a high level, we are interested in helping practitioners and researchers find ways to improve code review environments. We do this by investigating two novel aspects of code review, namely (1) how developers perform code reviews with existing tools, (2) what makes a code review successful or unsuccessful and (3) what aspects of existing tools help or hinder the success of code reviews?
+
 **For developing a better understanding of how code reviews are performed:**
 
 1. How do reviewers navigate code (ie. the "unix-diff") during code review?
