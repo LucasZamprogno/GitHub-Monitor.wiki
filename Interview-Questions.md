@@ -18,7 +18,7 @@ Code:
 
 Collaboration:
 
-11. What information do you typically get from reading comments?
+11. What information do you typically get from reading other comments in the code review or pull request?
 12. What information do you typically get from resources which are external to GitHub?
 13. Is any information typically missing or hard to find?
 
